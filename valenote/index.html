@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ValeNote — idealland</title>
+  <meta name="description" content="ValeNote is a self-hosted Markdown-native note-taking app.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="hero-bg hero-bg--flipped" style="background-image:url('../images/matt-palmer-M7EnqaUt6Yg-unsplash.jpg')" aria-hidden="true"></div>
+  <div class="inner-page">
+    <div class="inner-overlay">
+      <nav class="top-nav" aria-label="Site navigation"><a href="../index.html" class="nav-logo">idealland</a><div class="nav-links"><a href="../products.html">Products</a><a href="../about.html">About</a></div></nav>
+      <header class="inner-hero"><p class="inner-hero-label">Self-hosted Markdown Notes</p><h1 class="inner-hero-title">ValeNote</h1><p class="inner-hero-subtitle">Own your notes as plain Markdown while keeping a capable web workspace within reach.</p></header>
+    </div>
+    <main class="content-area">
+      <h2>Notes you can keep</h2><p>ValeNote stores notes as plain <code>.md</code> files with YAML frontmatter, so they remain portable, easy to back up, and yours to control.</p>
+      <h2>What it includes</h2><ul><li>Version history, backlinks, full-text search, tags, and image upload.</li><li>Remote sync to S3 or WebDAV storage.</li><li>Dark mode and a browser-based workspace.</li><li>A built-in MCP server for AI agent integration.</li></ul>
+      <h2>Get started</h2><p>Mount persistent data and notes directories, set a strong production secret, then open the application on port 8080. Change the initial administrator password after first sign-in.</p><pre><code>docker run -d --name valenote -p 8080:8080 \
+  -v ./data:/data -v ./notes:/notes \
+  -e VALENOTE_SECRET_KEY=your-secure-secret \
+  bytetopia/valenote:latest</code></pre>
+      <p><a href="https://github.com/idealland-apps/ValeNote" class="cta-link" target="_blank" rel="noopener">View source and full setup guide on GitHub →</a></p>
+    </main>
+    <footer class="inner-footer"><span>&copy; idealland</span><a href="../products.html">All products</a><a href="mailto:hi@idealland.app">Contact us</a></footer>
+  </div>
+</body>
+</html>

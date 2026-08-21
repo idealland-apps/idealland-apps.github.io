@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PikaAnalytics — idealland</title>
+  <meta name="description" content="PikaAnalytics is lightweight self-hosted website analytics.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="hero-bg hero-bg--flipped" style="background-image:url('../images/matt-palmer-M7EnqaUt6Yg-unsplash.jpg')" aria-hidden="true"></div>
+  <div class="inner-page">
+    <div class="inner-overlay">
+      <nav class="top-nav" aria-label="Site navigation"><a href="../index.html" class="nav-logo">idealland</a><div class="nav-links"><a href="../products.html">Products</a><a href="../about.html">About</a></div></nav>
+      <header class="inner-hero"><p class="inner-hero-label">Self-hosted Web Analytics</p><h1 class="inner-hero-title">PikaAnalytics</h1><p class="inner-hero-subtitle">Know how your site is used without giving its analytics to a third party.</p></header>
+    </div>
+    <main class="content-area">
+      <h2>What it does</h2><p>PikaAnalytics is a self-hosted Go and React analytics service. Add a single tracking script to your pages, then inspect traffic in your own dashboard.</p>
+      <h2>What you can see</h2><ul><li>Page views, unique visitors, visit trends, and top pages.</li><li>Referrers, browsers, operating systems, devices, and countries.</li><li>Per-site configuration through a simple admin console.</li><li>Cookie-free tracking using <code>navigator.sendBeacon</code> when available.</li></ul>
+      <h2>Get started</h2><p>Start the container, open <code>/admin/</code>, create a site key, and copy the generated <code>pulse.js</code> snippet into your website’s <code>&lt;head&gt;</code>.</p><pre><code>docker run -d --name pikaanalytics -p 8080:8080 \
+  -v pikaanalytics_data:/app/data -e DATA_PATH=/app/data \
+  --restart unless-stopped bytetopia/pikaanalytics:latest</code></pre>
+      <p><a href="https://github.com/idealland-apps/PikaAnalytics" class="cta-link" target="_blank" rel="noopener">View source and integration guide on GitHub →</a></p>
+    </main>
+    <footer class="inner-footer"><span>&copy; idealland</span><a href="../products.html">All products</a><a href="mailto:hi@idealland.app">Contact us</a></footer>
+  </div>
+</body>
+</html>

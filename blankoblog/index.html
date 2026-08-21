@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlankoBlog — idealland</title>
+  <meta name="description" content="BlankoBlog is a lightweight self-hosted blog system built with React and Go.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="hero-bg hero-bg--flipped" style="background-image:url('../images/matt-palmer-M7EnqaUt6Yg-unsplash.jpg')" aria-hidden="true"></div>
+  <div class="inner-page">
+    <div class="inner-overlay">
+      <nav class="top-nav" aria-label="Site navigation"><a href="../index.html" class="nav-logo">idealland</a><div class="nav-links"><a href="../products.html">Products</a><a href="../about.html">About</a></div></nav>
+      <header class="inner-hero"><p class="inner-hero-label">Self-hosted Blog · In development</p><h1 class="inner-hero-title">BlankoBlog</h1><p class="inner-hero-subtitle">A simple, lightweight blog system built with React and Go.</p></header>
+    </div>
+    <main class="content-area">
+      <h2>A blog system in progress</h2><p>BlankoBlog brings public post reading and an administrator publishing workflow into one self-hosted application. It is currently under active development and is not yet recommended for production use.</p>
+      <h2>What is already included</h2><ul><li>Responsive post browsing and individual post pages.</li><li>Administrator login plus create, edit, and delete workflows.</li><li>A React frontend with a Go, Gin, SQLite, and JWT backend.</li><li>A single Docker image that serves both the frontend and API.</li></ul>
+      <h2>Try it locally</h2><p>Clone the repository and use its Docker Compose setup to build and run the current development version on port 8080.</p><pre><code>git clone https://github.com/idealland-apps/BlankoBlog.git
+cd BlankoBlog
+docker-compose up --build</code></pre>
+      <p><a href="https://github.com/idealland-apps/BlankoBlog" class="cta-link" target="_blank" rel="noopener">View source and development guide on GitHub →</a></p>
+    </main>
+    <footer class="inner-footer"><span>&copy; idealland</span><a href="../products.html">All products</a><a href="mailto:hi@idealland.app">Contact us</a></footer>
+  </div>
+</body>
+</html>

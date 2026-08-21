@@ -255,6 +255,24 @@ a {
   border-color: #111;
 }
 
+/* Product guides */
+.content-area pre {
+  max-width: 680px;
+  overflow-x: auto;
+  margin: 0 0 24px;
+  padding: 18px 20px;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  background: #f7f7f7;
+  color: #222;
+  font: 0.84rem/1.65 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  white-space: pre;
+}
+
+.content-area code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
 /* Products list */
 .product-list {
   display: flex;

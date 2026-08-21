@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PikaLink — idealland</title>
+  <meta name="description" content="PikaLink is a lightweight self-hosted URL shortener.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="hero-bg hero-bg--flipped" style="background-image:url('../images/matt-palmer-M7EnqaUt6Yg-unsplash.jpg')" aria-hidden="true"></div>
+  <div class="inner-page">
+    <div class="inner-overlay">
+      <nav class="top-nav" aria-label="Site navigation"><a href="../index.html" class="nav-logo">idealland</a><div class="nav-links"><a href="../products.html">Products</a><a href="../about.html">About</a></div></nav>
+      <header class="inner-hero"><p class="inner-hero-label">Self-hosted URL Shortener</p><h1 class="inner-hero-title">PikaLink</h1><p class="inner-hero-subtitle">A fast, lightweight URL shortener that keeps your links and analytics under your control.</p></header>
+    </div>
+    <main class="content-area">
+      <h2>Why PikaLink</h2><p>PikaLink combines a Go backend, SQLite storage, and a React admin interface in a deployment with no external database dependency.</p>
+      <h2>What it includes</h2><ul><li>Short links that preserve and merge subpaths and query parameters.</li><li>An admin interface to create, edit, search, import, and export links.</li><li>Access logs with referrer, user-agent, and IP analysis.</li><li>Customizable homepage and 404 page.</li></ul>
+      <h2>Get started</h2><p>Run the official Docker image, then open the admin portal at <code>/admin</code>. The default account is for first-run setup only—change its password immediately.</p><pre><code>docker run -d --name pikalink -p 8080:8080 \
+  -v pikalink_data:/app/data -e DATA_PATH=/app/data \
+  --restart unless-stopped bytetopia/pikalink:latest</code></pre>
+      <p><a href="https://github.com/idealland-apps/PikaLink" class="cta-link" target="_blank" rel="noopener">View source and full deployment guide on GitHub →</a></p>
+    </main>
+    <footer class="inner-footer"><span>&copy; idealland</span><a href="../products.html">All products</a><a href="mailto:hi@idealland.app">Contact us</a></footer>
+  </div>
+</body>
+</html>
